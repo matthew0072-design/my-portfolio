@@ -32,12 +32,11 @@
           />
         </div>
         <h3 class="mt-3 text-xl font-medium dark:text-white text-gray-900">Attayn Live</h3>
-        <p class="mb-4 mt-1 dark:text-gray-400 text-gray-700">
+        <p class="mb-4 mt-1 dark:text-gray-400 text-gray-700 max-w-[60ch]">
           Attayn Live is an educational and coaching platform built to connect expert coaches and content creators with learners worldwide through interactive digital experiences.
           The platform enables professionals to host live classes, coaching sessions, and real-time engagements in a structured environment.
           Creators can monetize their knowledge by offering paid content, sessions, and learning programs.
         </p>
-
         <div class="flex flex-wrap gap-2">
           <span class="rounded-full
             dark:border-gray-600 border-purple-200
@@ -89,7 +88,7 @@
           />
         </div>
         <h3 class="mt-3 text-xl font-medium dark:text-white text-gray-900">Webe Insights</h3>
-        <p class="mb-4 mt-1 dark:text-gray-400 text-gray-700">
+        <p class="mb-4 mt-1 dark:text-gray-400 text-gray-700 max-w-[61ch]">
           Webe Insights is a multi-tenant collaboration platform that assigns each customer a unique subdomain for managing their own workspace and team.
           An admin dashboard handles platform-level control, while customer domains focus on daily collaboration.
           Users create projects and groups where members interact through real-time chat powered by Firebase.
@@ -141,7 +140,7 @@
           />
         </div>
         <h3 class="mt-3 text-xl font-medium dark:text-white text-gray-900">Attayn Dashboard</h3>
-        <p class="mb-4 mt-1 text-base dark:text-gray-400 text-gray-700">
+        <p class="mb-4 mt-1 text-base dark:text-gray-400 text-gray-700 max-w-[60ch]">
           The Attayn Live Report Dashboard is an administrative analytics system designed to give platform owners full visibility into overall activity and performance.
           It provides insights into user engagement, live sessions, content performance, and platform usage trends.
           Admins can monitor growth metrics, track interactions, and analyze data in real time to support informed decision-making.
@@ -194,7 +193,7 @@
           />
         </div>
         <h3 class="mt-3 text-xl font-medium dark:text-white text-gray-900">AveraMaximizer</h3>
-        <p class="mb-4 mt-1 text-base dark:text-gray-400 text-gray-700">
+        <p class="mb-4 mt-1 text-base dark:text-gray-400 text-gray-700 max-w-[60ch]">
           AveraMaximizer is a custom software development company that designs and builds scalable, secure, and user-friendly digital products.
           The team delivers end-to-end solutions, from design and prototyping to development and maintenance, using modular architectures that grow with business needs.
           By combining strategic product thinking with practical engineering, AveraMaximizer creates high-performance software that drives real business impact.

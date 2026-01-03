@@ -40,21 +40,30 @@
     <!-- Right Side Icons - Desktop Only -->
     <div class="hidden lg:flex items-center space-x-3 sm:space-x-4 z-50">
       <!-- LinkedIn -->
-      <a href="#" class="transition-colors
+      <div class="relative group">
+      <a href="https://www.linkedin.com/in/fagoroye-ayobami-486759239" target="_blank" class="transition-colors
         dark:text-gray-300 dark:hover:text-white
         text-gray-600 hover:text-purple-600" aria-label="LinkedIn">
         <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
           <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
         </svg>
       </a>
-
+        <div class="tooltip">
+          My LinkedIn Profile
+        </div>
+      </div>
       <!-- Resume -->
-      <a href="#" class="transition-colors
+      <div class="relative group">
+      <a href="/resume.pdf" target="_blank"
+         rel="noopener noreferrer" class="transition-colors
         dark:text-gray-300 dark:hover:text-white
         text-gray-600 hover:text-purple-600" aria-label="Download Resume">
         <svg version="1.0" xmlns="http://www.w3.org/2000/svg" class="w-[17px] h-[17px] sm:w-[19px] sm:h-[19px]" viewBox="0 0 200.000000 200.000000" preserveAspectRatio="xMidYMid meet"><g transform="translate(0.000000,200.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M257 1932 c-16 -17 -17 -96 -17 -934 0 -874 1 -916 18 -931 17 -16 83 -17 744 -17 690 0 726 1 741 18 16 17 17 79 17 693 l0 674 -258 257 -257 258 -486 0 c-458 0 -487 -1 -502 -18z m863 -348 l0 -216 29 -29 29 -29 216 0 216 0 0 -555 0 -555 -610 0 -610 0 0 800 0 800 365 0 365 0 0 -216z m370 -111 c0 -2 -47 -3 -105 -3 l-105 0 0 107 0 108 105 -105 c58 -58 105 -106 105 -107z"></path><path d="M752 1600 c-44 -27 -72 -76 -72 -128 0 -52 19 -91 60 -126 26 -21 42 -26 86 -26 103 0 154 51 154 152 0 46 -5 62 -26 88 -15 17 -39 37 -55 45 -40 21 -108 19 -147 -5z"></path><path d="M667 1266 c-35 -32 -53 -72 -62 -133 -13 -99 -26 -94 228 -91 l222 3 -2 69 c-3 77 -33 142 -77 165 -21 12 -31 11 -66 -3 -50 -20 -110 -21 -157 -1 -47 20 -56 19 -86 -9z"></path><path d="M610 850 c-24 -24 -26 -77 -4 -108 l15 -22 375 0 c361 0 375 1 394 20 12 12 20 33 20 55 0 22 -8 43 -20 55 -19 19 -33 20 -390 20 -357 0 -371 -1 -390 -20z"></path><path d="M606 528 c-22 -31 -20 -84 4 -108 19 -19 33 -20 390 -20 357 0 371 1 390 20 24 24 26 77 4 108 l-15 22 -379 0 -379 0 -15 -22z"></path></g></svg>
       </a>
-
+        <div class="tooltip">
+          Open My Resume
+        </div>
+      </div>
       <!-- Theme Toggle -->
       <button
           @click="toggleTheme"
@@ -149,7 +158,7 @@
             </h3>
 
             <!-- LinkedIn -->
-            <a href="#"
+            <a href="https://www.linkedin.com/in/fagoroye-ayobami-486759239" target="_blank"
                @click="closeMobileMenu"
                class="flex items-center px-4 py-3 rounded-lg mb-2 transition-all
               dark:text-gray-300 dark:hover:bg-gray-800/50 dark:hover:text-white
@@ -161,7 +170,8 @@
             </a>
 
             <!-- Resume -->
-            <a href="#"
+            <a href="/resume.pdf" target="_blank"
+               rel="noopener noreferrer"
                @click="closeMobileMenu"
                class="flex items-center px-4 py-3 rounded-lg mb-2 transition-all
               dark:text-gray-300 dark:hover:bg-gray-800/50 dark:hover:text-white
@@ -408,5 +418,30 @@ watch(() => window.location.hash, (newHash) => {
 .slide-enter-to,
 .slide-leave-from {
   transform: translateX(0);
+}
+/* Tooltip Styles */
+.tooltip {
+  @apply absolute top-full left-1/2 -translate-x-1/2 mt-2
+  px-3 py-1.5 text-xs font-medium whitespace-nowrap
+  rounded-lg shadow-lg pointer-events-none
+  opacity-0 invisible
+  transition-all duration-200 ease-out
+  dark:bg-gray-800 dark:text-white dark:border dark:border-gray-700
+  bg-gray-900 text-white;
+  transform: translateX(-50%) translateY(-4px);
+}
+
+.group:hover .tooltip {
+  @apply opacity-100 visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Tooltip arrow */
+.tooltip::after {
+  content: '';
+  @apply absolute bottom-full left-1/2 -translate-x-1/2
+  border-4 border-transparent
+  dark:border-b-gray-800
+  border-b-gray-900;
 }
 </style>
