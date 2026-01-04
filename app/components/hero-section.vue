@@ -1,5 +1,5 @@
 <template>
-  <div id="about" class="relative z-10 container mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20 pt-16 md:pt-20">
+  <div id="about" class="relative z-10 container mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-20 pt-20">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-10 lg:gap-12 items-center">
       <!-- Left Content -->
       <div data-aos="fade-right"
@@ -44,7 +44,7 @@
         <!-- Description -->
         <p data-aos="fade-up"
            data-aos-delay="400" class="dark:text-gray-400 text-gray-700 text-base sm:text-lg leading-relaxed max-w-full lg:max-w-xl my-4 md:my-5">
-          I'm Fagoroye Ayobami Matthew, but everybody calls Mattscript. A fullstack web developer specializing in JavaScript and complete web solutions. My journey began with intensive training in 2020, leading to professional development experience starting January 2022.
+          I'm Fagoroye Ayobami Matthew, but everybody calls me Mattscript. A fullstack web developer specializing in JavaScript and complete web solutions. My journey began with intensive training in 2020, leading to professional development experience starting January 2022.
           I thrive on challenging projects where I can solve complex problems and create exceptional user experiences. My approach combines technical precision with creative problem-solving to deliver robust, user-friendly applications.
         </p>
 
